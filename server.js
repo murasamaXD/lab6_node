@@ -407,7 +407,7 @@ app.use((err, req, res, next) => {
 
 const start = async () => {
   try {
-    await sequelize.sync({ alter: true }); 
+    //await sequelize.sync({ alter: true }); 
     app.listen(PORT, () => console.log(`Сервер синхронізовано та запущено на порту ${PORT}`));   
   } catch (e) { console.error(e); }
 };
